@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/Codex/static/css/main.4398d477.css",
+    "main.js": "/Codex/static/js/main.0c67fa12.js",
+    "static/js/453.eca5f793.chunk.js": "/Codex/static/js/453.eca5f793.chunk.js",
+    "static/media/mabfm.png": "/Codex/static/media/mabfm.db0bc6849c5b8edc74c7.png",
+    "static/media/carsquare.png": "/Codex/static/media/carsquare.d6f1c2d62702e5d24345.png",
+    "static/media/apollo.png": "/Codex/static/media/apollo.1cf284c092df1a212b51.png",
+    "static/media/janta.png": "/Codex/static/media/janta.4670c011223cdc844d27.png",
+    "static/media/shrimantri.png": "/Codex/static/media/shrimantri.77a1f4f09c6ade809ff9.png",
+    "static/media/anmol.png": "/Codex/static/media/anmol.7022dbca1b396b0d014f.png",
+    "static/media/itrc.png": "/Codex/static/media/itrc.2a3546cb0856f61e9947.png",
+    "index.html": "/Codex/index.html",
+    "main.4398d477.css.map": "/Codex/static/css/main.4398d477.css.map",
+    "main.0c67fa12.js.map": "/Codex/static/js/main.0c67fa12.js.map",
+    "453.eca5f793.chunk.js.map": "/Codex/static/js/453.eca5f793.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4398d477.css",
+    "static/js/main.0c67fa12.js"
+  ]
+}
