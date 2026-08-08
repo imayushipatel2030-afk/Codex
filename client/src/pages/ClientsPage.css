@@ -1,0 +1,192 @@
+/* ===========================
+   CLIENTS PAGE
+=========================== */
+
+.clients-page{
+    width:100%;
+    background:#ffffff;
+    overflow:hidden;
+}
+
+/* ===========================
+   PAGE HEADER
+=========================== */
+
+.clients-header{
+    width:100%;
+    background:#69c233;
+    padding:70px 20px;
+    text-align:center;
+}
+
+.clients-header-content h1{
+    color:#fff;
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.clients-header-content p{
+    color:#f5f5f5;
+    font-size:17px;
+    margin:0;
+}
+
+/* ===========================
+   CLIENTS SECTION
+=========================== */
+
+.clients-section{
+    padding:70px 20px;
+}
+
+.clients-container{
+    max-width:1200px;
+    margin:0 auto;
+}
+
+.clients-container h2{
+    text-align:center;
+    font-size:34px;
+    color:#222;
+    margin-bottom:20px;
+}
+
+.clients-description{
+    max-width:850px;
+    margin:0 auto 50px;
+    text-align:center;
+    color:#666;
+    font-size:17px;
+    line-height:1.8;
+}
+
+/* ===========================
+   CLIENT GRID
+=========================== */
+
+.clients-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    gap:30px;
+}
+
+.client-card{
+    background:#fff;
+    border:1px solid #e8e8e8;
+    border-radius:10px;
+    padding:25px;
+    height:170px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    transition:all .3s ease;
+    box-shadow:0 3px 12px rgba(0,0,0,.06);
+}
+
+.client-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.client-card img{
+    max-width:150px;
+    max-height:90px;
+    object-fit:contain;
+    transition:.3s;
+}
+
+.client-card:hover img{
+    transform:scale(1.05);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+    .clients-header-content h1{
+        font-size:36px;
+    }
+
+    .clients-container h2{
+        font-size:30px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .clients-header{
+        padding:55px 20px;
+    }
+
+    .clients-header-content h1{
+        font-size:30px;
+    }
+
+    .clients-header-content p{
+        font-size:15px;
+    }
+
+    .clients-section{
+        padding:50px 20px;
+    }
+
+    .clients-container h2{
+        font-size:26px;
+    }
+
+    .clients-description{
+        font-size:15px;
+    }
+
+    .clients-grid{
+        grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+        gap:20px;
+    }
+
+    .client-card{
+        height:140px;
+        padding:20px;
+    }
+
+    .client-card img{
+        max-width:120px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .clients-header-content h1{
+        font-size:26px;
+    }
+
+    .clients-container h2{
+        font-size:22px;
+    }
+
+    .clients-description{
+        font-size:14px;
+        line-height:1.7;
+    }
+
+    .clients-grid{
+        grid-template-columns:1fr 1fr;
+        gap:15px;
+    }
+
+    .client-card{
+        height:120px;
+        padding:15px;
+    }
+
+    .client-card img{
+        max-width:100px;
+    }
+
+}

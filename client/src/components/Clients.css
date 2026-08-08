@@ -1,0 +1,75 @@
+.clients {
+  padding: 80px 20px;
+  background: #f8f9fa;
+}
+
+.clients-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.clients-container h2 {
+  font-size: 36px;
+  color: #16a34a;
+  margin-bottom: 15px;
+}
+
+.clients-container p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 50px;
+  line-height: 1.6;
+}
+
+/* Grid Layout */
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Client Card */
+.client-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.client-card:hover {
+  transform: translateY(-8px);
+  border-color: #16a34a;
+  box-shadow: 0 10px 25px rgba(22, 163, 74, 0.25);
+}
+
+/* Logo */
+.client-card img {
+  width: 140px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .clients-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .clients-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .clients-container h2 {
+    font-size: 30px;
+  }
+
+  .clients-container p {
+    font-size: 15px;
+  }
+}
