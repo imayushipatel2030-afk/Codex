@@ -8,6 +8,8 @@ import SolutionPage from "./pages/SolutionPage";
 import SurveySolutionPage from "./pages/SurveySolutionPage";
 import ClientsPage from "./pages/ClientsPage";
 import ContactPage from "./pages/ContactPage";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
 
 // Components
 import Header from "./components/Header";
@@ -33,6 +35,10 @@ function App() {
         />
         <Route path="/clients" element={<ClientsPage />} />
         <Route path="/contact" element={<ContactPage />} />
+
+        {/* Authentication Pages */}
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
       </Routes>
 
       {/* Footer */}
